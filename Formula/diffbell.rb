@@ -12,6 +12,12 @@ class Diffbell < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/CodeTalks/homebrew-tap/releases/download/diffbell-0.1.6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "ed79ecc52403e4d20acf088c02e88296028f2dde1d735c7b974cdbd91410723d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "bfc934a2747c9f4ea8bfcd9e8bfbe8460c911baa06fd5ec467ada78bcb8efa5c"
+  end
+
   depends_on "certifi" => :no_linkage
   depends_on :macos
   depends_on "pydantic" => :no_linkage
